@@ -1,0 +1,39 @@
+#Home {
+  width: 100%;
+  min-height: calc(100vh - 80px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 48px;
+  padding: 48px 80px;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+#ProfileCard {
+  width: 520px;
+  height: 620px;
+  flex-shrink: 0;
+}
+
+#AboutMe {
+  width: 620px;
+  height: 620px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 1180px) {
+  #Home {
+    flex-direction: column;
+    padding: 48px 24px;
+    overflow-y: auto;
+  }
+
+  #ProfileCard,
+  #AboutMe {
+    width: 100%;
+    max-width: 620px;
+    height: auto;
+    min-height: 620px;
+  }
+}

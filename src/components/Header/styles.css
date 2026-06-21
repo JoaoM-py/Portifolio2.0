@@ -1,0 +1,42 @@
+header {
+ display: flex;
+ align-items: center;
+
+ padding-left: 100px;
+ padding-right: 100px;
+ padding-top: 50px;
+
+ 
+ justify-content: space-between;
+}
+
+
+#Home header .themeButton{
+ cursor: pointer;
+}
+
+#light #Home header .themeButton{
+ filter: invert(100%);
+}
+
+
+header .social{
+ display: flex;
+}
+
+header .social .middle-icon{
+ padding-left: 30px;
+ padding-right: 30px;    
+}
+
+#light header .social .linkedin{
+ filter: invert(100%);
+}
+
+#light #Home header .social .middle-icon{
+ filter: invert(100%);
+}
+
+#light #Home header .social .intagram{
+ filter: invert(100%);
+}

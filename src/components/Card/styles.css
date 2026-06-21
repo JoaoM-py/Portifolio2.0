@@ -1,0 +1,110 @@
+#AboutMe {
+  width: 620px;
+  height: 620px;
+  flex-shrink: 0;
+
+  padding: 56px 20px;
+  box-sizing: border-box;
+
+  background: transparent;
+  border: none;
+  box-shadow: none;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+#AboutMe .about-header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  margin-bottom: 44px;
+}
+
+#AboutMe .about-header span {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 600;
+  color: #0ee6b7;
+  font-size: 18px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+#AboutMe .about-line {
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    rgba(14, 230, 183, 0.75),
+    rgba(14, 230, 183, 0.05)
+  );
+}
+
+#AboutMe .about-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+#AboutMe h2 {
+  font-family: "IBM Plex Mono", monospace;
+font-weight: 600;
+  font-size: 38px;
+  font-weight: 700;
+  color: #ffffff;
+
+  margin: 0 0 26px;
+}
+
+#AboutMe h2 span {
+  color: #0ee6b7;
+}
+
+#AboutMe p {
+  color: #cfd3d6;
+font-family: "Share Tech Mono", monospace;
+font-weight: 600;
+  font-size: 16px;
+  line-height: 1.75;
+
+  margin: 0 0 40px;
+}
+
+#AboutMe .about-stats {
+  display: flex;
+  gap: 20px;
+}
+
+#AboutMe .stat-card {
+  flex: 1;
+
+  padding: 22px 18px;
+  border-radius: 14px;
+
+  background: rgba(14, 230, 183, 0.06);
+  border: 1px solid rgba(14, 230, 183, 0.22);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+}
+
+#AboutMe .stat-card strong {
+  color: #0ee6b7;
+  font-size: 32px;
+  line-height: 1;
+  margin-bottom: 10px;
+}
+
+#AboutMe .stat-card span {
+  font-family: "IBM Plex Mono", monospace;
+font-weight: 600;
+  color: #ffffff;
+  font-size: 14px;
+}
