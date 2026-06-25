@@ -30,12 +30,15 @@ export default function AboutMe() {
         <div className="about-stats">
           <div className="stat-card">
             <strong>3+</strong>
-            <span>Anos de experiência</span>
+            <span>Anos de <br/> 
+                  experiência
+              </span>
           </div>
 
           <div className="stat-card">
             <strong>20+</strong>
-            <span>Projetos desenvolvidos</span>
+            <span>Projetos <br/> 
+              desenvolvidos</span>
           </div>
         </div>
       </div>

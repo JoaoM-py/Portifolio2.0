@@ -1,4 +1,10 @@
 import perfilImage from "../../assets/images/EU2.png";
+import linkedin from "../../assets/socials/in.svg";
+import github from "../../assets/socials/hub.svg";
+import wapp from "../../assets/socials/wapp.svg";
+import email from "../../assets/socials/at.svg";
+
+
 import "./styles.css";
 
 export default function ProfileCard() {
@@ -9,8 +15,13 @@ export default function ProfileCard() {
           <img src={perfilImage} alt="João Marcos Oliveira" />
         </div>
 
-        <h1>João Marcos</h1>
-        <h2>Desenvolvedor Full Stack</h2>
+        <h1>
+          <span>&lt;</span>João Marcos<span>/&gt;</span>
+          </h1>
+          
+        <h2>
+          Desenvolvedor Full Stack
+        </h2>
 
         <div className="profile-line" />
 
@@ -20,7 +31,8 @@ export default function ProfileCard() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            in
+            <img src={linkedin}/>
+            
           </a>
 
           <a
@@ -28,17 +40,19 @@ export default function ProfileCard() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            GH
+            <img src={github} width="60" height="30" ></img>
           </a>
 
-          <a href="mailto:joao.jmadr@gmail.com">@</a>
+          <a href="mailto:joao.jmadr@gmail.com">
+            <img src={email} width="60" height="30" ></img>
+          </a>
 
           <a
             href="https://wa.me/5512996363453"
             target="_blank"
             rel="noopener noreferrer"
           >
-            W
+            <img src={wapp} width="60" height="30" ></img>
           </a>
         </div>
 

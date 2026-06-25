@@ -1,3 +1,10 @@
+@font-face {
+  font-family: "Miracode";
+  src: url("../../assets/fonts/Miracode.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
 #AboutMe {
   width: 620px;
   height: 620px;
@@ -27,7 +34,7 @@
 #AboutMe .about-header span {
   font-family: "IBM Plex Mono", monospace;
   font-weight: 600;
-  color: #0ee6b7;
+  color: #B68774;
   font-size: 18px;
   font-weight: 600;
   white-space: nowrap;
@@ -38,36 +45,36 @@
   height: 1px;
   background: linear-gradient(
     90deg,
-    rgba(14, 230, 183, 0.75),
+    #B68774,
     rgba(14, 230, 183, 0.05)
   );
 }
 
-#AboutMe .about-content {
+#AboutMe .about-content {  
   display: flex;
   flex-direction: column;
   justify-content: center;
 }
 
 #AboutMe h2 {
-  font-family: "IBM Plex Mono", monospace;
-font-weight: 600;
-  font-size: 38px;
+  font-family: "Miracode", monospace;
+  font-weight: 600;
+  font-size: 30px;
   font-weight: 700;
-  color: #ffffff;
+  color: #1C1E1B;
 
   margin: 0 0 26px;
 }
 
 #AboutMe h2 span {
-  color: #0ee6b7;
+  color: #22B91A;
 }
 
 #AboutMe p {
-  color: #cfd3d6;
-font-family: "Share Tech Mono", monospace;
-font-weight: 600;
-  font-size: 16px;
+  color: #294936;
+  font-family: "Miracode", monospace;
+  font-weight: 600;
+  font-size: 13px;
   line-height: 1.75;
 
   margin: 0 0 40px;
@@ -79,32 +86,37 @@ font-weight: 600;
 }
 
 #AboutMe .stat-card {
-  flex: 1;
+  width: 36%;
+  height: 80%;
 
-  padding: 22px 18px;
+  padding: 15px 18px;
   border-radius: 14px;
 
-  background: rgba(14, 230, 183, 0.06);
-  border: 1px solid rgba(14, 230, 183, 0.22);
+  background: rgba(34, 185, 26, 0.12);
+  border: 1px solid rgba(34, 185, 26, 0.22);
 
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
   align-items: center;
-  justify-content: center;
+  justify-content:center;
+  gap: 5px;
 
-  text-align: center;
+  text-align: left;
 }
 
 #AboutMe .stat-card strong {
-  color: #0ee6b7;
-  font-size: 32px;
+  color: #22B91A;
+  align-items: center;
+  font-size: 35px;
   line-height: 1;
   margin-bottom: 10px;
 }
 
 #AboutMe .stat-card span {
-  font-family: "IBM Plex Mono", monospace;
-font-weight: 600;
-  color: #ffffff;
-  font-size: 14px;
+  font-family: "Miracode", monospace;
+  font-weight: 800;
+  color: #212922;
+  font-size: 16px;
+  padding-bottom:5px;
+
 }

@@ -11,19 +11,18 @@
   width: 100%;
   height: 100%;
 
-  border-radius: 24px;
+  border-radius: 10px;
 
-background:
-  linear-gradient(#171A1B,#171A1B) padding-box,
+  background: rgba(34, 185, 26, 0.12);
+  /* linear-gradient(#171A1B,#171A1B) padding-box,
   linear-gradient(
     135deg,
     rgba(14,230,183,.25),
     rgba(112,0,255,.15)
-  ) border-box;
+  ) border-box; */
 
-border: 1px solid transparent;
-  /* box-shadow: 0 0 40px rgba(14, 230, 183, 0.08); */     /*borda glow neon*/
-
+  border: 1px solid transparent;
+  /* box-shadow: 0 0 40px rgba(14, 230, 183, 0.08); */ /*borda glow neon*/
 
   display: flex;
   flex-direction: column;
@@ -38,8 +37,7 @@ border: 1px solid transparent;
   border-radius: 50%;
   overflow: hidden;
 
-  border: 2px solid rgba(14, 230, 183, 0.7);
-  box-shadow: 0 0 28px rgba(14, 230, 183, 0.18);
+  box-shadow: 0 0 28px rgba(34,185,26, 0.18);
 
   margin-bottom: 32px;
 }
@@ -50,29 +48,36 @@ border: 1px solid transparent;
   object-fit: cover;
 }
 
-#ProfileCard h1 {
-  font-family: "IBM Plex Mono", monospace;
-font-weight: 600;
-  font-size: 42px;
-  font-weight: 700;
-  color: #ffffff;
-  margin: 0 0 8px;
-  text-align: center;
+@font-face {
+  font-family: "Miracode";
+  src: url("../../assets/fonts/Miracode.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
 }
 
+#ProfileCard h1 {
+  font-family: "Miracode";
+  font-size: 25px;
+  font-weight: 600;
+  font-style: normal;
+  color: #294936;
+  margin: 0 0 8px;
+  text-align: center;
+} /* nome */
+
 #ProfileCard h2 {
-  font-family: "JetBrains Mono", monospace;
-  font-size: 20px;
-  font-weight: 500;
-  color: #0ee6b7;
+  font-family: "Miracode", monospace;
+  font-size: 13px;
+  font-weight: 600;
+  color: #B68774;
   margin: 0;
   text-align: center;
-}
+} /*profissão */
 
 #ProfileCard .profile-line {
   width: 64px;
   height: 2px;
-  background: #0ee6b7;
+  background: #22B91A;
   margin: 24px 0 32px;
   opacity: 0.8;
 }
@@ -88,13 +93,14 @@ font-weight: 600;
   height: 48px;
 
   border-radius: 50%;
-  border: 1px solid rgba(14, 230, 183, 0.8);
+  border: 1px solid rgba(34, 185, 26, 0.8);
 
   display: flex;
   align-items: center;
   justify-content: center;
 
-  color: #ffffff;
+  color: #000000;
+  font-family: "Miracode", monospace;
   font-size: 14px;
   font-weight: 600;
   text-decoration: none;
@@ -103,17 +109,17 @@ font-weight: 600;
 }
 
 #ProfileCard .social-links a:hover {
-  color: #0ee6b7;
+  color: #22B91A;
   transform: translateY(-3px);
   box-shadow: 0 0 18px rgba(14, 230, 183, 0.25);
 }
 
 #ProfileCard .hire-button {
   padding: 16px 42px;
-  border-radius: 8px;
+  border-radiu-s: 8px;
 
-  border: 1px solid #0ee6b7;
-  color: #0ee6b7;
+  border: 1px solid #22b91a;
+  color: #22b91a;
   text-decoration: none;
   text-transform: uppercase;
 
